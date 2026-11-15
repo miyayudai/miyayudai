@@ -16,7 +16,7 @@
 ### 🎮 Game Development
 | Repository | Description | Status |
 | :--- | :--- | :--- |
-| [**`game-life-sim`**](https://github.com/miyayudai/game-life-sim) | お金と人生幸福度をテーマにした人生シミュレーション・ゲーム | `Active` |
+| [**`game-life-sim`**](https://github.com/miyayudai/game-life-sim) | お金と人生幸福度をテーマにした人生シミュレーション・ゲーム ＆ Gymnasium/SMDP強化学習環境 (Web UI / Docker対応, Phase 10 / Cycle 114完了) | `Active` |
 | [**`game-auf`**](https://github.com/miyayudai/game-auf) | ファミリーフィッシング・リメイク開発 (Unreal Engine) | `Active` |
 
 ### 🤖 Robotics & Simulation
@@ -27,15 +27,15 @@
 ### 🧠 AI & Paper Implementations
 | Repository | Description | Status |
 | :--- | :--- | :--- |
-| [**`paper-ai-collection-impl`**](https://github.com/miyayudai/paper-ai-collection-impl) | 論文手法のPython実装 (NeRF, Mamba, Diffusion, KAN, etc.) | `Active` |
+| [**`paper-ai-collection-impl`**](https://github.com/miyayudai/paper-ai-collection-impl) | 論文手法のPython実装 (63手法実装済み: NeRF, Mamba, Diffusion, KAN, SAM, MPPI, etc.) | `Active` |
 | [**`paper-local-llm-impl`**](https://github.com/miyayudai/paper-local-llm-impl) | ローカルLLM推論・量子化の実験検証 | `Active` |
 
 ### 📚 Textbooks & Study (教科書・学習・写経)
 | Repository | Description | Status |
 | :--- | :--- | :--- |
-| [**`study-mikanos`**](https://github.com/miyayudai/study-mikanos) | 『ゼロからのOS自作入門 (MikanOS)』完全自己完結・理論解説＆C++/Python検証 | `Active` |
+| [**`study-mikanos`**](https://github.com/miyayudai/study-mikanos) | 『ゼロからのOS自作入門 (MikanOS)』完全自己完結・理論解説＆C++/Pythonシミュレーション検証 (第0〜10.7章完了: 86/228, 684 Tests) | `Active` |
 | [**`study-cpp-tutorial`**](https://github.com/miyayudai/study-cpp-tutorial) | 『Modern C++ Tutorial』実践学習 (C++11/14/17/20, Docker) | `Active` |
-| [**`study-reinforcement-learning`**](https://github.com/miyayudai/study-reinforcement-learning) | Sutton & Barto『強化学習 第2版』理論・アルゴリズム検証 | `Active` |
+| [**`study-reinforcement-learning`**](https://github.com/miyayudai/study-reinforcement-learning) | Sutton & Barto『強化学習 第2版』理論・アルゴリズム検証 (第1〜9章完了: 89/162 Units) | `Active` |
 | [**`study-docker-containers`**](https://github.com/miyayudai/study-docker-containers) | Docker公式マルチコンテナWebアプリ写経検証 | `Active` |
 | [**`study-linear-algebra`**](https://github.com/miyayudai/study-linear-algebra) | Pythonによる線形代数の基礎学習・実装 | `Active` |
 | [**`study-deep-learning`**](https://github.com/miyayudai/study-deep-learning) | Bishop『Deep Learning (2024)』全20章完全実装 (98 Notebooks, 1320 Tests) | `Archived` |
