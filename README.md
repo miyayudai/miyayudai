@@ -22,6 +22,7 @@
 ### 🤖 Robotics & Simulation
 | Repository | Description | Status |
 | :--- | :--- | :--- |
+| [**`sim-ASSETS-codes-`**](https://github.com/miyayudai/sim-ASSETS-codes-) | Isaac Sim ロボット・環境アセット＆USDビルダー資産 (GitHub × Google Drive ハイブリッド構成) | `Active` |
 | [**`proto-omniverse`**](https://github.com/miyayudai/proto-omniverse) | NVIDIA Omniverse & Isaac Sim ロボティクス検証プロトタイプ | `Active` |
 
 ### 🧠 AI & Paper Implementations
@@ -39,7 +40,7 @@
 | [**`study-docker-containers`**](https://github.com/miyayudai/study-docker-containers) | Docker公式マルチコンテナWebアプリ写経検証 | `Active` |
 | [**`study-linear-algebra`**](https://github.com/miyayudai/study-linear-algebra) | Pythonによる線形代数の基礎学習・実装 | `Active` |
 | [**`study-deep-learning`**](https://github.com/miyayudai/study-deep-learning) | Bishop『Deep Learning (2024)』全20章完全実装 (98 Notebooks, 1320 Tests) | `Archived` |
-| [**`study-prml`**](https://github.com/miyayudai/study-prml) | Bishop『PRML』全15章完全実装・ライブラリ化 (64 Notebooks, 255 Tests) | `Archived` |
+| [**`study-prml`**](https://github.com/miyayudai/study-prml) | Bishop『PRML』全15章完全実装・ライブラリ化 (64 Notebooks, 255 Tests, Colab対応・定期再監修中) | `Active` |
 
 ### 🎓 Academic & Research (研究・発表)
 | Repository | Description | Status |
@@ -56,6 +57,6 @@
 ### 👨‍💻 Agent Workspace
 | Repository | Description | Status |
 | :--- | :--- | :--- |
-| [**`agent-docs`**](https://github.com/miyayudai/agent-docs) | AIエージェント用ドキュメント・知識ベース集約リポジトリ | `Active` |
+| [**`agent-docs`**](https://github.com/miyayudai/agent-docs) | AIエージェント用ドキュメント・知識ベース集約リポジトリ (共通規範・新規作成手順・定期再監修台帳) | `Active` |
 
 ---
