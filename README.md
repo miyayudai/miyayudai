@@ -39,7 +39,7 @@
 | [**`study-reinforcement-learning`**](https://github.com/miyayudai/study-reinforcement-learning) | Sutton & Barto『強化学習 第2版』理論・アルゴリズム検証 (第1〜9章完了: 89/162 Units) | `Active` |
 | [**`study-docker-containers`**](https://github.com/miyayudai/study-docker-containers) | Docker公式マルチコンテナWebアプリ写経検証 | `Active` |
 | [**`study-linear-algebra`**](https://github.com/miyayudai/study-linear-algebra) | Pythonによる線形代数の基礎学習・実装 | `Active` |
-| [**`study-deep-learning`**](https://github.com/miyayudai/study-deep-learning) | Bishop『Deep Learning (2024)』全20章完全実装 (98 Notebooks, 1320 Tests) | `Archived` |
+| [**`study-deep-learning`**](https://github.com/miyayudai/study-deep-learning) | Bishop『Deep Learning (2024)』全20章完全実装 (98 Notebooks, 1339 Tests, Colab対応・定期再監修中) | `Active` |
 | [**`study-prml`**](https://github.com/miyayudai/study-prml) | Bishop『PRML』全15章完全実装・ライブラリ化 (64 Notebooks, 255 Tests, Colab対応・定期再監修中) | `Active` |
 
 ### 🎓 Academic & Research (研究・発表)
