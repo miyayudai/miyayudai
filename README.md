@@ -34,12 +34,12 @@
 ### 📚 Textbooks & Study (教科書・学習・写経)
 | Repository | Description | Status |
 | :--- | :--- | :--- |
-| [**`study-blender`**](https://github.com/miyayudai/study-blender) | Blender Python (`bpy`) 3Dモデリング・アニメーション・アドオン＆映像制作学習 (第0〜1.4章完了: 11/295 Units, 95 Tests) | `Active` |
-| [**`study-isaacsim`**](https://github.com/miyayudai/study-isaacsim) | NVIDIA Isaac Sim (OpenUSD / PhysX 5 / ROS 2 / Isaac Lab RL) ロボティクス学習 (第0〜1.4章完了: 11/289 Units, 81 Tests) | `Active` |
+| [**`study-blender`**](https://github.com/miyayudai/study-blender) | Blender Python (`bpy`) 3Dモデリング・アニメーション・アドオン＆映像制作学習 (第0〜1章完了: 16/295 Units, 137 Tests) | `Active` |
+| [**`study-isaacsim`**](https://github.com/miyayudai/study-isaacsim) | NVIDIA Isaac Sim (OpenUSD / PhysX 5 / ROS 2 / Isaac Lab RL) ロボティクス学習 (第0〜1.7章完了: 14/289 Units, 105 Tests) | `Active` |
 | [**`study-unreal-cpp`**](https://github.com/miyayudai/study-unreal-cpp) | Unreal Engine 5 C++ アーキテクチャ・プラグイン開発・ゲームメカニクス学習 (第0〜1.4章完了: 11/314 Units, 87 C++ + 44 pytest Tests) | `Active` |
-| [**`study-mikanos`**](https://github.com/miyayudai/study-mikanos) | 『ゼロからのOS自作入門 (MikanOS)』完全自己完結・理論解説＆C++/Pythonシミュレーション検証 (第0〜11章完了: 93/228, 741 Tests) | `Active` |
+| [**`study-mikanos`**](https://github.com/miyayudai/study-mikanos) | 『ゼロからのOS自作入門 (MikanOS)』完全自己完結・理論解説＆C++/Pythonシミュレーション検証 (第0〜11章・12.5節完了: 98/228, 786 Tests) | `Active` |
 | [**`study-cpp-tutorial`**](https://github.com/miyayudai/study-cpp-tutorial) | 『Modern C++ Tutorial』実践学習 (C++11/14/17/20, Docker) | `Active` |
-| [**`study-reinforcement-learning`**](https://github.com/miyayudai/study-reinforcement-learning) | Sutton & Barto『強化学習 第2版』理論・アルゴリズム検証 (第1〜10章・11.2節完了: 98/162 Units) | `Active` |
+| [**`study-reinforcement-learning`**](https://github.com/miyayudai/study-reinforcement-learning) | Sutton & Barto『強化学習 第2版』理論・アルゴリズム検証 (第1〜10章・11.3節完了: 99/162 Units) | `Active` |
 | [**`study-docker-containers`**](https://github.com/miyayudai/study-docker-containers) | Docker公式マルチコンテナWebアプリ写経検証 | `Active` |
 | [**`study-linear-algebra`**](https://github.com/miyayudai/study-linear-algebra) | Pythonによる線形代数の基礎学習・実装 | `Active` |
 | [**`study-deep-learning`**](https://github.com/miyayudai/study-deep-learning) | Bishop『Deep Learning (2024)』全20章完全実装 (98 Notebooks, 1339 Tests, Colab対応・定期再監修中) | `Active` |
@@ -60,6 +60,7 @@
 ### 👨‍💻 Agent Workspace
 | Repository | Description | Status |
 | :--- | :--- | :--- |
+| [**`ai-hub`**](https://github.com/miyayudai/ai-hub) | Antigravity × Gemini マルチ環境統合AI基盤 (共有記憶/PC台帳/GitHub参照/Drive連携 MCPサーバー & Plugin) | `Active` |
 | [**`agent-docs`**](https://github.com/miyayudai/agent-docs) | AIエージェント用ドキュメント・知識ベース集約リポジトリ (共通規範・新規作成手順・定期再監修台帳) | `Active` |
 
 ---
